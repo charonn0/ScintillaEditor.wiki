@@ -9,7 +9,6 @@
 This class wraps the scintilla instance. Each Editor may own several documents, and belong to several instances of EditControl.
 
 ##Event Definitions
-* [Resized](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Resized)
 * [ScintillaEvent](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.ScintillaEvent)
 
 ##Methods
