@@ -13,5 +13,8 @@
 |LParam|Ptr|The LParam argument for `Msg`|
 |DirectMessage|Boolean|Optional. If `True`, messages are sent directly to Scintilla|
 
+##Return value
+The return value depends on the specific `Msg` being sent.
+
 ##Remarks
 Sends a message to Scintilla either via the system's message-passing API or by directly invoking the internal Scintilla routine.
