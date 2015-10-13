@@ -1,4 +1,4 @@
-# [Scintilla](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla).[Editor](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor).CurrentDocument
+# [Scintilla](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla).[Editor](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor).DirectFn
 
 ##Property Declaration
 ```vbnet
