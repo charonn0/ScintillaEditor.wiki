@@ -24,8 +24,5 @@ This class wraps the scintilla instance. Each Editor may own several documents, 
 * [DirectPtr](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.DirectPtr)
 * [Enabled](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Enabled)
 
-##Shared Properties
-* [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances)
-
 ##Delegate Methods
 * [Scintilla_Direct](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Scintilla_Direct)
