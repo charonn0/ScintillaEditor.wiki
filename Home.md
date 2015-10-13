@@ -1,0 +1,1 @@
+This projects allows REALbasic and Xojo applications to use the Scintilla edit control in a manner similar to the built-in TextArea class.
