@@ -1,28 +1,28 @@
 # [Scintilla](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla).Editor
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Editor
 ```
 
-##Remarks
+## Remarks
 This class wraps the scintilla instance. Each Editor may own several documents, and belong to several instances of EditControl.
 
-##Event Definitions
+## Event Definitions
 * [ScintillaEvent](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.ScintillaEvent)
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Constructor)
 * [Handle](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Handle)
 * [LastError](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.LastError)
 * [Parent](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Parent)
 * [SendMessage](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.SendMessage)
 
-##Properties
+## Properties
 * [CurrentDocument](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.CurrentDocument)
 * [DirectFn](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.DirectFn)
 * [DirectPtr](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.DirectPtr)
 * [Enabled](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Enabled)
 
-##Delegate Methods
+## Delegate Methods
 * [Scintilla_Direct](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor.Scintilla_Direct)

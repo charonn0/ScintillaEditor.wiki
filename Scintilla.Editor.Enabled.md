@@ -1,9 +1,9 @@
 # [Scintilla](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla).[Editor](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.Editor).Enabled
 
-##Property Declaration
+## Property Declaration
 ```vbnet
  Enabled As Boolean
 ```
 
-##Remarks
+## Remarks
 Supersedes RectControl.Enabled.

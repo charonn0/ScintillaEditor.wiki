@@ -1,15 +1,15 @@
 # [Scintilla](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla).EditControl
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class EditControl
  Inherits Canvas
 ```
 
-##Remarks
+## Remarks
 This class provides a convenient Canvas-based control that contains a Scintilla.Editor instance. The Scintilla edit interface will respect the dimensions of the Canvas, completely obscuring it.
 
-##Event Definitions
+## Event Definitions
 * [AutoCompleteCancel](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.AutoCompleteCancel)
 * [AutoCompleteSelection](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.AutoCompleteSelection)
 * [CallTipClicked](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.CallTipClicked)
@@ -33,7 +33,7 @@ This class provides a convenient Canvas-based control that contains a Scintilla.
 * [ScintillaEvent](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.ScintillaEvent)
 * [TextChanged](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.TextChanged)
 
-##Methods
+## Methods
 * [Annotations](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.Annotations)
 * [AppendText](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.AppendText)
 * [AutoComplete](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.AutoComplete)
@@ -57,7 +57,7 @@ This class provides a convenient Canvas-based control that contains a Scintilla.
 * [Style](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.Style)
 * [TextSelection](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.TextSelection)
 
-##Properties
+## Properties
 * [BackColor As Color](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.BackColor)
 * [CaptureMouse As Boolean](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.CaptureMouse)
 * [CaretPosition As Integer](https://github.com/charonn0/ScintillaEditor/wiki/Scintilla.EditControl.CaretPosition)
